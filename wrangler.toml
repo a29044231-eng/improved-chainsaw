@@ -1,4 +1,5 @@
-name = "sturdy-robot"
+
+name = "improved-chainsaw"
 main = "src/index.js"
 compatibility_date = "2026-12-02"
 
@@ -10,5 +11,5 @@ run_worker_first = ["/api/*"]
 
 [[d1_databases]]
 binding = "DB"
-database_name = "REPLACE_WITH_YOUR_D1_DATABASE_NAME"
-database_id = "46ac3c67-eb13-49d9-be23-38f09979b283"
+database_name = "songmailletter"
+database_id = "6ff25b1d-2a5f-4d66-9780-0c1221f4cd62"
