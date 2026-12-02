@@ -1,23 +1,33 @@
-<section id="sml-announcement" class="sml-announcement">
-  <button class="sml-close"
-          onclick="document.getElementById('sml-announcement').remove()"
-          aria-label="Close announcement">
-    ×
-  </button>
-
-  <div class="sml-announcement-top">
-    <span class="sml-icon">💌</span>
-    <span class="sml-label">A LITTLE NOTE FROM SONGMAIL</span>
-  </div>
-
-  <h2>Thank You For Visiting! 💗</h2>
-
-  <p>
-    We're making something special.
-    More lovely updates are coming soon!
-  </p>
-
-  <span class="sml-date">2 DECEMBER 2026</span>
-
-  <div class="sml-signoff">Made with a little extra love ♡</div>
-</section>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff3f7">
+  <meta name="description" content="Send a song with a message. Make someone's day with Songmail.">
+  <title>Songmail — send a song, say what you feel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Songmail home"><span class="brand-mark">♡</span><span>songmail</span></a>
+    <nav><a href="/#browse">Browse messages</a><a href="/#create">Send a song</a></nav>
+    <a class="nav-cta" href="/#create">Send a Songmail <span>♡</span></a>
+  </header>
+  <section id="sml-announcement" aria-label="Site announcement">
+    <button class="sml-close" type="button" aria-label="Dismiss announcement"
+      onclick="document.getElementById('sml-announcement').remove()">×</button>
+    <div class="sml-label">💌 A LITTLE NOTE FROM SONGMAIL</div>
+    <h2>Thank You For Visiting! 💗</h2>
+    <p>We're making something special. More lovely updates are coming soon!</p>
+    <span class="sml-date">2 December 2026</span>
+  </section>
+  <main id="app"><div class="loading">Opening something lovely…</div></main>
+  <footer class="footer"><a class="brand" href="/"><span class="brand-mark">♡</span><span>songmail</span></a><p>A song and a message, sent with feeling.</p><span>Made with love ♡</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
