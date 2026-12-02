@@ -13,16 +13,27 @@
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
   <header class="topbar">
-    <a class="brand" href="/" aria-label="Songmail home"><span class="brand-mark">♡</span><span>songmail</span></a>
+    <a class="brand" href="/" aria-label="Songmail home">
+      <span class="brand-mark">♡</span>
+      <span>songmail</span>
+    </a>
+
     <nav>
       <a href="/#browse">Browse messages</a>
       <a href="/#create">Send a song</a>
-      <a href="/about.html">About</a>
     </nav>
-    <a class="nav-cta" href="/#create">Send a Songmail <span>♡</span></a>
+
+    <a class="about-cta" href="/about.html">About Songmail</a>
+
+    <a class="nav-cta" href="/#create">
+      Send a Songmail <span>♡</span>
+    </a>
   </header>
+
   <section id="sml-announcement" aria-label="Site announcement">
     <button class="sml-close" type="button" aria-label="Dismiss announcement"
       onclick="document.getElementById('sml-announcement').remove()">×</button>
@@ -31,8 +42,20 @@
     <p>We're making something special. More lovely updates are coming soon!</p>
     <span class="sml-date">2 December 2026</span>
   </section>
-  <main id="app"><div class="loading">Opening something lovely…</div></main>
-  <footer class="footer"><a class="brand" href="/"><span class="brand-mark">♡</span><span>songmail</span></a><p>A song and a message, sent with feeling.</p><span>Made with love ♡</span></footer>
+
+  <main id="app">
+    <div class="loading">Opening something lovely…</div>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="/">
+      <span class="brand-mark">♡</span>
+      <span>songmail</span>
+    </a>
+    <p>A song and a message, sent with feeling.</p>
+    <span>Made with love ♡</span>
+  </footer>
+
   <script src="/app.js"></script>
 </body>
 </html>
