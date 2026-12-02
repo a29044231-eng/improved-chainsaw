@@ -30,3 +30,43 @@
 #sml-announcement .sml-date{color:#ad929e;font:600 10px 'DM Sans',sans-serif;letter-spacing:1.5px;text-transform:uppercase}
 #sml-announcement .sml-close{position:absolute;right:13px;top:11px;width:32px;height:32px;border:1px solid #f1dce4;border-radius:50%;background:#fff;color:#bd5d82;font-size:23px;line-height:1;cursor:pointer}
 @media(max-width:600px){#sml-announcement{margin:12px 14px 0;padding:22px 42px 18px 16px;border-radius:16px}#sml-announcement p{font-size:13px}}
+
+
+/* About Songmail button */
+.about-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 17px;
+  border-radius: 999px;
+  background: #fff0f5;
+  border: 1px solid #f1dce4;
+  color: #bd5d82;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.about-cta:hover {
+  background: #fce3ec;
+  transform: translateY(-2px);
+}
+
+/* Keep the About button visible on phones */
+@media (max-width: 760px) {
+  .about-cta {
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+
+  .topbar {
+    gap: 8px;
+  }
+
+  .nav-cta {
+    padding: 9px 11px;
+    font-size: 10px;
+  }
+}
