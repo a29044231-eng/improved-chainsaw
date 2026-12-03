@@ -1,0 +1,841 @@
+:root{--ink:#49333d;--muted:#927d86;--pink:#e88eae;--pink-dark:#bd5d82;--line:#f1dce4;--paper:#fffdfb;--rose:#fff1f5;--shadow:0 22px 70px rgba(132,75,99,.12)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(145deg,#fff8fa 0%,#fff3f7 48%,#fffaf5 100%);min-height:100vh;overflow-x:hidden}.ambient{position:fixed;pointer-events:none;border-radius:50%;filter:blur(2px);opacity:.5;z-index:-1}.ambient-one{width:360px;height:360px;background:#ffe0eb;top:110px;left:-230px}.ambient-two{width:420px;height:420px;background:#fbe9e2;right:-280px;top:55vh}.topbar{height:78px;max-width:1160px;margin:auto;padding:0 26px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-family:'Playfair Display',serif;font-size:25px;font-weight:700;letter-spacing:-.7px}.brand-mark{color:var(--pink-dark);font-family:serif;font-size:30px}.topbar nav{display:flex;gap:30px}.topbar nav a{color:#806b75;text-decoration:none;font-size:13px;font-weight:600}.nav-cta{font-size:13px;text-decoration:none;color:#fff;background:#cf7898;border-radius:999px;padding:12px 18px;box-shadow:0 7px 18px #e9b5c8}.nav-cta span{margin-left:7px}.hero{max-width:1160px;margin:34px auto 70px;padding:40px 26px 0;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:40px}.eyebrow{color:var(--pink-dark);text-transform:uppercase;letter-spacing:2.4px;font-size:10px;font-weight:700}.hero h1{font:600 clamp(43px,6vw,72px)/1.06 'Playfair Display',serif;letter-spacing:-2.2px;margin:18px 0;color:#563c48}.hero h1 em{font-family:'Dancing Script',cursive;color:#cf7898;font-size:1.12em;font-weight:600}.hero-copy{max-width:470px;color:#8b7780;font-size:15px;line-height:1.85}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn{border:0;border-radius:999px;padding:14px 21px;font:700 13px 'DM Sans';cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:#ce7898;color:#fff;box-shadow:0 9px 22px #e9c0cf}.btn-light{background:#fff;color:#8e6476;border:1px solid var(--line)}.hero-note{font-size:11px;color:#ad929e;margin-top:19px}.hero-art{min-height:390px;position:relative;display:grid;place-items:center}.halo{position:absolute;width:min(410px,90%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ffe1eb 0%,#fff0f5 57%,transparent 70%)}.envelope-scene{position:relative;width:min(390px,90%);height:275px;filter:drop-shadow(0 28px 23px rgba(156,91,117,.18));animation:float 5s ease-in-out infinite}.env-back{position:absolute;inset:30px 18px 0;background:#f1b6ca;border-radius:13px}.env-front{position:absolute;bottom:0;left:0;right:0;height:195px;background:linear-gradient(145deg,#f9cbd9,#eaa3bc);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);border-radius:0 0 12px 12px}.env-flap{position:absolute;top:30px;left:18px;right:18px;height:150px;background:linear-gradient(145deg,#f8d4df,#e9a6bd);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;filter:brightness(1.02)}.letter-peek{position:absolute;left:54px;right:54px;top:58px;height:170px;background:#fffdf8;border-radius:5px;display:grid;place-items:center;color:#c47d97;font:22px 'Dancing Script',cursive;box-shadow:0 4px 12px #b96c8c22}.seal{position:absolute;z-index:3;left:50%;top:142px;transform:translateX(-50%);width:73px;height:73px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e99aaf,#b94e70 78%);box-shadow:inset 0 3px 8px #fff5,0 6px 12px #a84d6d55;display:grid;place-items:center;color:#ffe8ef;font:34px Georgia}.spark{position:absolute;color:#e5a0b7;font-size:24px}.s1{top:25px;right:32px}.s2{bottom:42px;left:10px}.s3{top:95px;left:2px;font-size:17px}.section{max-width:1120px;margin:0 auto 86px;padding:0 26px}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font:600 36px 'Playfair Display',serif;margin:10px 0}.section-head p{color:var(--muted);font-size:13px}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:#ffffffb8;border:1px solid #f3e1e8;border-radius:20px;padding:23px;box-shadow:0 10px 35px #8f50600b}.feature-icon{width:43px;height:43px;border-radius:14px;background:#fff0f5;display:grid;place-items:center;font-size:20px}.feature h3{font:600 19px 'Playfair Display';margin:15px 0 7px}.feature p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}.panel{max-width:850px;margin:0 auto 80px;padding:34px;background:#fffdfd;border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow)}.panel h2{font:600 34px 'Playfair Display';margin:7px 0}.panel-intro{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:24px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:700;color:#826b77}.field input,.field textarea,.field select{width:100%;border:1px solid #eedde4;background:#fffafb;border-radius:12px;padding:13px 14px;font:13px 'DM Sans';color:var(--ink);outline:none}.field textarea{min-height:145px;resize:vertical;line-height:1.7}.field input:focus,.field textarea:focus,.field select:focus{border-color:#d98eaa;box-shadow:0 0 0 3px #fbe7ee}.hint{font-size:10px;color:#ad929e}.choice-row{display:flex;gap:9px;flex-wrap:wrap}.choice{position:relative}.choice input{position:absolute;opacity:0}.choice span{display:inline-flex;border:1px solid #eedde4;border-radius:999px;padding:10px 13px;font-size:11px;color:#866d79;cursor:pointer;background:#fff}.choice input:checked+span{background:#fff0f5;border-color:#d78da8;color:#a34f72;font-weight:700}.toggle-line{display:flex;gap:9px;align-items:center;font-size:12px;color:#806b75}.toggle-line input{accent-color:#c96f91}.form-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px}.form-status{font-size:12px;color:#b24f70}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.letter-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;text-decoration:none;color:inherit;box-shadow:0 8px 26px #8f50600b;transition:.2s;display:flex;flex-direction:column;min-height:190px}.letter-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.card-top{display:flex;justify-content:space-between;color:#c27a96;font-size:11px}.card-title{font:600 20px 'Playfair Display';margin:17px 0 7px}.card-excerpt{font-size:11px;line-height:1.7;color:#9a8790;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.card-bottom{margin-top:auto;padding-top:15px;display:flex;justify-content:space-between;font-size:10px;color:#b08b9a}.empty{grid-column:1/-1;text-align:center;padding:35px;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:18px}.loading{text-align:center;padding:90px 20px;color:var(--muted)}.footer{border-top:1px solid #f1e0e6;max-width:1120px;margin:0 auto;padding:28px 26px 38px;display:flex;align-items:center;justify-content:space-between;gap:15px;color:#aa929d;font-size:10px}.footer .brand{font-size:20px}.footer .brand-mark{font-size:24px}.letter-page{max-width:900px;margin:30px auto 85px;padding:0 20px}.letter-top{text-align:center;margin-bottom:24px}.letter-top h1{font:600 34px 'Playfair Display';margin:9px 0}.letter-top p{color:var(--muted);font-size:12px}.open-stage{min-height:440px;display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid #f2dfe7;border-radius:25px;background:radial-gradient(circle at 50% 45%,#fff 0%,#fff5f8 65%,#fdf0f4 100%);padding:30px}.open-instruction{position:absolute;bottom:23px;text-align:center;color:#a66b83;font-size:12px;letter-spacing:.1px}.instruction-icon{font-size:23px;display:block;margin-bottom:5px;animation:bob 1.4s infinite}.interactive-envelope{position:relative;width:min(410px,88vw);height:280px;filter:drop-shadow(0 24px 20px #9f587122);touch-action:pan-y}.interactive-envelope .env-back{inset:28px 15px 0}.interactive-envelope .env-front{height:198px}.interactive-envelope .env-flap{top:28px;left:15px;right:15px;height:155px;z-index:4;transition:transform 1s ease;backface-visibility:hidden}.interactive-envelope.opened .env-flap{transform:rotateX(180deg);z-index:0}.interactive-envelope .letter-peek{top:60px;z-index:2;transition:transform 1.2s ease,height 1.2s ease}.interactive-envelope.opened .letter-peek{transform:translateY(-135px) scale(1.04);height:220px}.interactive-envelope .seal{top:145px;cursor:pointer;border:0;transition:transform .35s,opacity .35s}.interactive-envelope.opened .seal{opacity:0;transform:translateX(-50%) scale(1.8) rotate(25deg);pointer-events:none}.seal:focus-visible{outline:3px solid #9b5572;outline-offset:5px}.cut-line{position:absolute;z-index:7;left:12%;right:12%;top:74px;border-top:2px dashed #fff8;opacity:0;pointer-events:none}.cutter{position:absolute;z-index:8;top:32px;left:5%;font-size:37px;cursor:grab;touch-action:none;filter:drop-shadow(0 4px 4px #855);user-select:none}.interactive-envelope.cutter-mode .cut-line{opacity:1}.interactive-envelope.opened .cutter{opacity:0;pointer-events:none}.letter-paper{display:none;position:relative;max-width:720px;margin:-20px auto 0;padding:52px clamp(23px,7vw,72px);background:#fffdf8;border:1px solid #eee2d5;border-radius:5px;box-shadow:0 18px 55px #87576b1b;min-height:400px;transform-origin:top;animation:unfold .9s ease both}.letter-paper.visible{display:block}.paper-flower{position:absolute;right:20px;top:15px;color:#e6b2c2;font-size:25px}.paper-title{font:600 27px 'Playfair Display';color:#694a58;margin:0 0 24px}.paper-to{font:17px 'Dancing Script';color:#bd7892;margin-bottom:15px}.paper-message{font:17px/2 'Dancing Script',cursive;color:#5d4851;white-space:pre-wrap;overflow-wrap:anywhere;min-height:130px}.paper-closing{font:22px 'Dancing Script';color:#bd7892;margin-top:25px}.paper-from{text-align:right;font:20px 'Dancing Script';color:#9e647d;margin-top:8px}.paper-date{text-align:right;color:#b49ba4;font-size:10px;margin-top:22px}.letter-tools{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:20px 0}.music-box,.guestbook-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:16px}.music-box h3,.guestbook-box h3{font:600 20px 'Playfair Display';margin:0 0 12px}.music-box iframe{width:100%;max-width:520px;height:170px;border:0;border-radius:12px}.music-box audio{width:100%}.guest-list{display:grid;gap:9px;margin:14px 0}.guest-item{background:#fff8fa;border-radius:12px;padding:12px}.guest-item strong{font-size:11px}.guest-item p{font-size:12px;color:#806b75;margin:5px 0 0;white-space:pre-wrap}.small-form{display:grid;grid-template-columns:1fr 2fr auto;gap:8px}.small-form input{min-width:0;border:1px solid var(--line);border-radius:10px;padding:11px;font:12px 'DM Sans'}.small-form .btn{padding:10px 14px}.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:#5a414d;color:white;padding:12px 18px;border-radius:999px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}.theme-lavender .letter-paper{background:#fffaff;border-color:#e8dff2}.theme-blue .letter-paper{background:#fbfdff;border-color:#dce8f1}.theme-vintage .letter-paper{background:#fff8e9;border-color:#ead9b9}.theme-cream .letter-paper{background:#fffdf1;border-color:#eee5c7}@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-12px) rotate(1deg)}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes unfold{from{opacity:0;transform:perspective(900px) rotateX(-15deg) translateY(-20px)}to{opacity:1;transform:perspective(900px) rotateX(0) translateY(0)}}@media(max-width:760px){.topbar{height:68px;padding:0 18px}.topbar nav{display:none}.nav-cta{padding:10px 13px;font-size:11px}.hero{grid-template-columns:1fr;margin-top:18px;padding:22px 20px 0;gap:10px}.hero h1{font-size:52px}.hero-art{min-height:310px}.envelope-scene{transform:scale(.88)}.section{padding:0 18px;margin-bottom:65px}.feature-grid,.gallery{grid-template-columns:1fr}.feature{padding:20px}.panel{margin:0 14px 65px;padding:23px 18px;border-radius:20px}.panel h2{font-size:29px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.form-actions{align-items:flex-start;flex-direction:column}.footer{padding:24px 18px;flex-wrap:wrap}.footer p{order:3;width:100%;margin:0}.open-stage{min-height:390px;padding:18px 8px}.interactive-envelope{transform:scale(.84);margin:-15px 0}.letter-page{padding:0 13px}.letter-paper{padding:42px 23px;min-height:350px}.paper-message{font-size:16px}.small-form{grid-template-columns:1fr}.letter-top h1{font-size:29px}}@media(max-width:380px){.hero h1{font-size:45px}.hero-art{min-height:270px}.envelope-scene{transform:scale(.75)}.interactive-envelope{transform:scale(.72);margin:-30px 0}.open-stage{min-height:350px}}
+
+/* Simplified Songmail controls */
+.browse-search{max-width:560px;margin:0 auto 22px;display:flex;gap:9px}
+.browse-search input{flex:1;min-width:0;border:1px solid #eedde4;background:#fffafb;border-radius:999px;padding:14px 18px;font:13px 'DM Sans';color:var(--ink);outline:none}
+.browse-search input:focus{border-color:#d98eaa;box-shadow:0 0 0 3px #fbe7ee}
+.browse-search .btn{white-space:nowrap}
+.success-panel,.error-panel{text-align:center;margin-top:55px}
+.success-heart{font:56px 'Dancing Script';color:var(--pink-dark);margin-bottom:10px}
+.success-actions{justify-content:center}
+.back-link{display:inline-block;margin-top:22px;color:#a66b83;font-size:12px;text-decoration:none}
+.letter-tools[hidden]{display:none}
+.letter-home{text-align:center;margin:24px 0 0}
+.instruction-actions{margin-top:10px}
+.instruction-actions .btn{padding:9px 15px;font-size:11px}
+.cutter{position:absolute;z-index:8;top:24px;left:5%;width:180px;height:48px;border:0;background:transparent;cursor:grab;touch-action:none;user-select:none;filter:drop-shadow(0 4px 4px #8555);display:flex;align-items:center;gap:0;padding:0}
+.cutter:active{cursor:grabbing}
+.cutter-blade{display:block;width:118px;height:12px;background:linear-gradient(180deg,#fff8d8,#d4ad55 48%,#a77b2d);clip-path:polygon(0 50%,100% 0,88% 100%);border-radius:2px}
+.cutter-handle{display:block;width:54px;height:17px;margin-left:-3px;border-radius:5px 12px 12px 5px;background:linear-gradient(180deg,#f8df9b,#b98737);border:1px solid #9c702e}
+.open-stage{touch-action:pan-y}
+@media(max-width:760px){.browse-search{margin-left:18px;margin-right:18px}.browse-search input{padding:12px 14px}.success-actions{flex-direction:column;align-items:stretch}.cutter{transform:scale(.8);transform-origin:left center}}
+@media print{.topbar,.footer,.open-stage,.letter-tools,.music-box,.letter-home{display:none!important}.letter-page{margin:0;padding:0}.letter-paper{display:block!important;box-shadow:none;border:0;margin:0 auto}}
+
+
+/* Songmail announcement */
+#sml-announcement{position:relative;max-width:1108px;margin:18px auto 0;padding:24px 58px 22px 26px;background:rgba(255,255,255,.82);border:1px solid #f1dce4;border-radius:20px;box-shadow:0 12px 35px rgba(132,75,99,.08);text-align:center}
+#sml-announcement .sml-label{color:#bd5d82;font:700 10px 'DM Sans',sans-serif;letter-spacing:2px;text-transform:uppercase}
+#sml-announcement h2{margin:10px 0 7px;color:#563c48;font:600 clamp(22px,4vw,30px)/1.2 'Playfair Display',serif}
+#sml-announcement p{margin:0 0 9px;color:#8b7780;font:14px/1.6 'DM Sans',sans-serif}
+#sml-announcement .sml-date{color:#ad929e;font:600 10px 'DM Sans',sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+#sml-announcement .sml-close{position:absolute;right:13px;top:11px;width:32px;height:32px;border:1px solid #f1dce4;border-radius:50%;background:#fff;color:#bd5d82;font-size:23px;line-height:1;cursor:pointer}
+@media(max-width:600px){#sml-announcement{margin:12px 14px 0;padding:22px 42px 18px 16px;border-radius:16px}#sml-announcement p{font-size:13px}}
+
+
+/* About Songmail button */
+.about-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 17px;
+  border-radius: 999px;
+  background: #fff0f5;
+  border: 1px solid #f1dce4;
+  color: #bd5d82;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.about-cta:hover {
+  background: #fce3ec;
+  transform: translateY(-2px);
+}
+
+/* Keep the About button visible on phones */
+@media (max-width: 760px) {
+  .about-cta {
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+
+  .topbar {
+    gap: 8px;
+  }
+
+  .nav-cta {
+    padding: 9px 11px;
+    font-size: 10px;
+  }
+}
+
+
+/* =========================================
+   SONGMAIL — DREAMY ROMANTIC PINK MAKEOVER
+   Add this at the VERY BOTTOM of style.css
+========================================= */
+
+:root {
+  --ink: #49313e;
+  --muted: #927986;
+  --pink: #e58eae;
+  --pink-dark: #ad5278;
+  --line: #f0d8e2;
+  --paper: #fffdfb;
+  --rose: #fff0f5;
+  --shadow: 0 22px 65px rgba(145, 75, 108, .12);
+}
+
+/* Background */
+body {
+  background:
+    radial-gradient(ellipse at 8% 12%, rgba(255, 215, 230, .55), transparent 34%),
+    radial-gradient(ellipse at 95% 40%, rgba(255, 229, 220, .5), transparent 30%),
+    linear-gradient(145deg, #fff9fb, #fff2f6 55%, #fffaf6);
+  color: var(--ink);
+}
+
+/* Soft decorative background details */
+body::before,
+body::after {
+  content: "✿";
+  position: fixed;
+  pointer-events: none;
+  z-index: -1;
+  color: rgba(215, 133, 165, .12);
+  font-size: 180px;
+  line-height: 1;
+}
+
+body::before {
+  top: 17%;
+  right: -45px;
+  transform: rotate(20deg);
+}
+
+body::after {
+  bottom: 8%;
+  left: -55px;
+  font-size: 145px;
+  transform: rotate(-20deg);
+}
+
+/* Navigation */
+.topbar {
+  position: relative;
+  z-index: 10;
+  border-bottom: 1px solid rgba(235, 205, 218, .55);
+}
+
+.brand {
+  transition: transform .25s ease;
+}
+
+.brand:hover {
+  transform: translateY(-2px);
+}
+
+.brand-mark {
+  text-shadow: 0 4px 12px rgba(190, 90, 130, .2);
+}
+
+.topbar nav a {
+  transition: color .2s ease;
+}
+
+.topbar nav a:hover {
+  color: var(--pink-dark);
+}
+
+.nav-cta,
+.btn-primary {
+  background: linear-gradient(135deg, #e99fba, #c96e94);
+  box-shadow: 0 8px 22px rgba(198, 104, 143, .23);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.nav-cta:hover,
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 27px rgba(198, 104, 143, .3);
+}
+
+.about-cta {
+  transition: all .25s ease;
+}
+
+.about-cta:hover {
+  background: #ffe5ef;
+  border-color: #e7b6c9;
+  box-shadow: 0 6px 16px rgba(180, 90, 125, .1);
+}
+
+/* Hero section */
+.hero {
+  position: relative;
+  margin-top: 45px;
+  margin-bottom: 85px;
+}
+
+.hero h1 {
+  color: #543746;
+  text-shadow: 0 3px 20px rgba(205, 133, 161, .08);
+}
+
+.hero h1 em {
+  color: #c96f94;
+}
+
+.eyebrow {
+  display: inline-block;
+  background: rgba(255, 230, 239, .8);
+  padding: 8px 13px;
+  border-radius: 999px;
+  letter-spacing: 2px;
+}
+
+.hero-copy {
+  color: #806b77;
+}
+
+.hero-note {
+  color: #a17d8d;
+}
+
+/* Hero envelope */
+.hero-art {
+  position: relative;
+}
+
+.halo {
+  background:
+    radial-gradient(circle, #ffe2ed 0%, #fff0f5 52%, transparent 72%);
+}
+
+.envelope-scene {
+  filter: drop-shadow(0 28px 25px rgba(160, 83, 117, .2));
+}
+
+.seal {
+  box-shadow:
+    inset 0 3px 8px #fff5,
+    0 7px 17px rgba(168, 77, 109, .3);
+}
+
+/* Buttons */
+.btn {
+  letter-spacing: .1px;
+}
+
+.btn-light {
+  background: rgba(255, 255, 255, .85);
+  border-color: #efd6e1;
+  transition: all .25s ease;
+}
+
+.btn-light:hover {
+  background: #fff0f5;
+  border-color: #e5b3c8;
+}
+
+/* Section headings */
+.section-head h2 {
+  color: #593b49;
+  letter-spacing: -.5px;
+}
+
+.section-head p {
+  color: #927986;
+}
+
+/* Feature cards */
+.feature-grid {
+  gap: 20px;
+}
+
+.feature {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, .76);
+  border: 1px solid rgba(239, 211, 224, .9);
+  border-radius: 23px;
+  padding: 27px;
+  box-shadow: 0 12px 35px rgba(130, 73, 99, .055);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.feature::after {
+  content: "✿";
+  position: absolute;
+  right: 12px;
+  bottom: -19px;
+  color: rgba(216, 139, 169, .12);
+  font-size: 75px;
+  pointer-events: none;
+}
+
+.feature:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 19px 42px rgba(130, 73, 99, .12);
+}
+
+.feature-icon {
+  background: linear-gradient(145deg, #fff0f5, #ffe2ed);
+  border: 1px solid #f7dce7;
+  box-shadow: 0 5px 15px rgba(194, 109, 145, .09);
+}
+
+.feature h3 {
+  color: #664454;
+}
+
+/* Forms and panels */
+.panel {
+  background: rgba(255, 255, 255, .9);
+  border: 1px solid #efd9e3;
+  border-radius: 29px;
+  box-shadow: 0 22px 65px rgba(132, 75, 99, .09);
+  position: relative;
+}
+
+.panel h2 {
+  color: #583a49;
+}
+
+.panel-intro {
+  color: #8e7883;
+}
+
+.field label {
+  color: #755665;
+}
+
+.field input,
+.field textarea,
+.field select {
+  background: #fffafb;
+  border-color: #ecd8e1;
+  border-radius: 13px;
+  transition: border-color .2s, box-shadow .2s, background .2s;
+}
+
+.field input:hover,
+.field textarea:hover,
+.field select:hover {
+  border-color: #e4b3c8;
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  background: #fff;
+  border-color: #cf789c;
+  box-shadow: 0 0 0 4px rgba(231, 160, 188, .16);
+}
+
+.choice span {
+  transition: all .2s ease;
+}
+
+.choice span:hover {
+  background: #fff0f5;
+  border-color: #e4b3c8;
+}
+
+.choice input:checked + span {
+  background: linear-gradient(135deg, #ffeaf2, #fbd9e6);
+  border-color: #d78da8;
+  color: #994b6d;
+}
+
+/* Browse gallery */
+.gallery {
+  gap: 19px;
+}
+
+.letter-card {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, .9);
+  border: 1px solid #f0dce5;
+  border-radius: 22px;
+  padding: 23px;
+  box-shadow: 0 9px 28px rgba(143, 80, 96, .055);
+  transition: transform .28s ease, box-shadow .28s ease;
+}
+
+.letter-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #f6c2d4, #d77f9f, #f5d6e1);
+}
+
+.letter-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 38px rgba(143, 80, 96, .13);
+}
+
+.card-title {
+  color: #634253;
+}
+
+.card-excerpt {
+  color: #897681;
+}
+
+.card-top {
+  color: #b76b8b;
+}
+
+.browse-search input {
+  background: rgba(255, 255, 255, .9);
+  border-color: #ecd8e1;
+  box-shadow: 0 5px 18px rgba(132, 75, 99, .04);
+}
+
+/* Announcement banner */
+#sml-announcement {
+  background:
+    radial-gradient(circle at 5% 10%, #fff0f5, transparent 40%),
+    rgba(255, 255, 255, .9);
+  border: 1px solid #efd5e1;
+  border-radius: 23px;
+  box-shadow: 0 13px 35px rgba(132, 75, 99, .075);
+}
+
+#sml-announcement h2 {
+  color: #573746;
+}
+
+#sml-announcement .sml-close {
+  transition: all .2s ease;
+}
+
+#sml-announcement .sml-close:hover {
+  background: #fff0f5;
+  transform: rotate(90deg);
+}
+
+/* Letter opening experience */
+.open-stage {
+  border-color: #efd8e3;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 50% 42%, #fff 0%, #fff4f8 58%, #fcebf2 100%);
+  box-shadow: 0 15px 40px rgba(132, 75, 99, .055);
+}
+
+.letter-paper {
+  border-color: #f0dfd6;
+  box-shadow: 0 22px 60px rgba(135, 87, 107, .13);
+  border-radius: 8px;
+}
+
+.paper-title {
+  color: #684655;
+}
+
+.paper-flower {
+  color: #dc9ab3;
+}
+
+/* Music and guestbook */
+.music-box,
+.guestbook-box {
+  border-radius: 21px;
+  border-color: #efdce5;
+  background: rgba(255, 255, 255, .9);
+  box-shadow: 0 9px 28px rgba(132, 75, 99, .045);
+}
+
+.guest-item {
+  background: #fff5f8;
+  border: 1px solid #f5e4eb;
+  border-radius: 14px;
+}
+
+/* Success and error screens */
+.success-panel,
+.error-panel {
+  background: rgba(255, 255, 255, .8);
+  border: 1px solid #f0dce5;
+  border-radius: 26px;
+  padding: 35px 20px;
+  box-shadow: var(--shadow);
+}
+
+.success-heart {
+  text-shadow: 0 8px 20px rgba(190, 90, 130, .18);
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid #efdce5;
+  color: #987e8b;
+}
+
+.footer .brand {
+  color: #654453;
+}
+
+/* Search and form focus accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgba(190, 93, 132, .45);
+  outline-offset: 3px;
+}
+
+/* Smooth reduced-motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* Mobile polish */
+@media (max-width: 760px) {
+  .hero {
+    margin-top: 24px;
+    margin-bottom: 65px;
+  }
+
+  .hero h1 {
+    line-height: 1.08;
+  }
+
+  .feature {
+    padding: 23px;
+  }
+
+  .panel {
+    background: rgba(255, 255, 255, .94);
+    border-radius: 23px;
+  }
+
+  .letter-card {
+    border-radius: 19px;
+  }
+
+  #sml-announcement {
+    box-shadow: 0 8px 25px rgba(132, 75, 99, .07);
+  }
+
+  .footer {
+    text-align: center;
+    justify-content: center;
+  }
+}
+
+
+/* Christmas Songmail design choices */
+.template-help { margin: -5px 0 12px; }
+.template-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.template-option { display: block; cursor: pointer; }
+.template-option > input { position: absolute; opacity: 0; pointer-events: none; }
+.template-preview { min-height: 126px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 7px; padding: 15px 10px; text-align: center; border: 2px solid #f0dce5; border-radius: 17px; background: #fff8fb; transition: .2s ease; }
+.template-preview-top { font-size: 25px; line-height: 1; }
+.template-preview strong { font-size: 13px; color: #654453; }
+.template-preview small { font-size: 11px; color: #987e8b; }
+.template-option input:checked + .template-preview { border-color: #c96e94; box-shadow: 0 0 0 3px rgba(201,110,148,.13); transform: translateY(-2px); }
+.template-option:focus-within .template-preview { outline: 3px solid rgba(190,93,132,.3); outline-offset: 3px; }
+.template-wishes .template-preview { background: linear-gradient(145deg,#fff8e9,#f2f8ed); }
+.template-bestie .template-preview { background: linear-gradient(145deg,#fff0f6,#fff9f0); }
+.template-winter .template-preview { background: linear-gradient(145deg,#f0f8ff,#fff); }
+
+/* The selected design is applied to the recipient's actual letter */
+.songmail-template .letter-paper { position: relative; overflow: hidden; }
+.songmail-template .template-decor { text-align: center; letter-spacing: 12px; font-size: 23px; margin: 0 0 22px; }
+.songmail-template .paper-flower { display: block; text-align: center; font-size: 30px; margin-bottom: 15px; }
+.songmail-template.template-pink-christmas-love .letter-paper { background: linear-gradient(145deg,#fffafd,#fff0f6); border: 1px solid #efcbd9; }
+.songmail-template.template-pink-christmas-love .template-decor,
+.songmail-template.template-pink-christmas-love .paper-flower { color: #cf779a; }
+.songmail-template.template-christmas-wishes .letter-paper { background: linear-gradient(145deg,#fffdf4,#f8fff4); border: 1px solid #d6dfc7; }
+.songmail-template.template-christmas-wishes .template-decor,
+.songmail-template.template-christmas-wishes .paper-flower { color: #a64e4e; }
+.songmail-template.template-christmas-wishes .paper-to,
+.songmail-template.template-christmas-wishes .paper-from { color: #476c4a; }
+.songmail-template.template-bestie-christmas .letter-paper { background: repeating-linear-gradient(135deg,#fff9fc 0,#fff9fc 18px,#fff2f7 18px,#fff2f7 36px); border: 1px solid #e8b7cc; }
+.songmail-template.template-bestie-christmas .template-decor,
+.songmail-template.template-bestie-christmas .paper-flower { color: #d66b9a; }
+.songmail-template.template-winter-wonderland .letter-paper { background: linear-gradient(145deg,#fff,#edf7ff); border: 1px solid #c9ddec; }
+.songmail-template.template-winter-wonderland .template-decor,
+.songmail-template.template-winter-wonderland .paper-flower { color: #75a9d0; }
+.songmail-template.template-winter-wonderland .paper-to,
+.songmail-template.template-winter-wonderland .paper-from { color: #426d91; }
+
+@media (max-width: 520px) {
+  .template-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .template-preview { min-height: 116px; padding: 12px 6px; }
+  .template-preview strong { font-size: 12px; }
+  .template-preview small { font-size: 10px; }
+}
+/* SONGMAIL — PINK CHRISTMAS SITE THEME
+   Add this to the VERY BOTTOM of your existing style.css.
+   Site-wide styling only: does not change envelopes or opened letters. */
+
+:root {
+  --ink: #49313e;
+  --muted: #927986;
+  --pink: #e58eae;
+  --pink-dark: #ad5278;
+  --line: #f0d8e2;
+  --paper: #fffdfb;
+  --rose: #fff0f5;
+  --shadow: 0 22px 65px rgba(145, 75, 108, .12);
+}
+
+/* Soft snowy pink background */
+body {
+  background:
+    radial-gradient(ellipse at 8% 10%, rgba(255, 218, 233, .8), transparent 34%),
+    radial-gradient(ellipse at 92% 35%, rgba(224, 240, 230, .55), transparent 30%),
+    radial-gradient(ellipse at 50% 100%, rgba(255, 231, 238, .65), transparent 42%),
+    linear-gradient(145deg, #fffafd 0%, #fff1f6 52%, #f8fcf8 100%);
+    color: var(--ink);
+}
+
+/* Floating snowflake decorations in the page background */
+body::before,
+body::after {
+  content: "❄";
+  position: fixed;
+  pointer-events: none;
+  z-index: -1;
+  color: rgba(255, 255, 255, .78);
+  text-shadow: 0 2px 12px rgba(184, 142, 164, .18);
+  line-height: 1;
+}
+body::before {
+  top: 16%;
+  right: 3%;
+  font-size: 105px;
+  transform: rotate(12deg);
+}
+body::after {
+  bottom: 8%;
+  left: 2%;
+  font-size: 82px;
+  transform: rotate(-15deg);
+}
+
+/* Header and navigation */
+.topbar {
+  position: relative;
+  z-index: 10;
+  border-bottom: 1px solid rgba(226, 195, 207, .65);
+  background: rgba(255, 250, 252, .58);
+  backdrop-filter: blur(12px);
+}
+.brand-mark {
+  color: #c45f86;
+  text-shadow: 0 3px 12px rgba(190, 90, 130, .2);
+}
+.topbar nav a {
+  transition: color .2s ease;
+}
+.topbar nav a:hover {
+  color: #a64d73;
+}
+
+/* Christmas pink call-to-action buttons */
+.nav-cta,
+.btn-primary {
+  background: linear-gradient(135deg, #e99fba, #c96e94);
+  box-shadow: 0 8px 22px rgba(198, 104, 143, .23);
+}
+.nav-cta:hover,
+.btn-primary:hover {
+  box-shadow: 0 12px 27px rgba(198, 104, 143, .3);
+}
+.btn-light,
+.about-cta {
+  background: rgba(255, 255, 255, .82);
+  border-color: #efd6e0;
+}
+.about-cta {
+  color: #a94f75;
+}
+.about-cta:hover {
+  background: #ffe8f0;
+  border-color: #e7b6c9;
+}
+
+/* Hero headings and little section labels */
+.eyebrow,
+#sml-announcement .sml-label {
+  color: #a94f75;
+}
+.hero h1 em {
+  color: #c66d91;
+}
+
+/* Frosted white cards and content panels */
+.feature,
+.panel,
+.letter-card,
+.music-box,
+.guestbook-box,
+#sml-announcement {
+  background: rgba(255, 253, 254, .88);
+  border-color: rgba(235, 207, 218, .9);
+  box-shadow: 0 14px 38px rgba(132, 75, 99, .09);
+  backdrop-filter: blur(8px);
+}
+.feature-icon {
+  background: linear-gradient(145deg, #fff0f5, #f1f8f1);
+}
+.letter-card:hover {
+  border-color: #e6b6c9;
+}
+
+/* Announcement banner */
+#sml-announcement {
+  background: linear-gradient(115deg, rgba(255, 248, 251, .96), rgba(246, 252, 247, .94));
+}
+#sml-announcement .sml-close {
+  color: #a94f75;
+  border-color: #efd6e0;
+}
+
+/* Form fields */
+.field input,
+.field textarea,
+.field select,
+.browse-search input {
+  background: rgba(255, 250, 252, .94);
+  border-color: #ecd6df;
+}
+.field input:focus,
+.field textarea:focus,
+.field select:focus,
+.browse-search input:focus {
+  border-color: #d98eaa;
+  box-shadow: 0 0 0 3px rgba(251, 231, 238, .9);
+}
+
+/* Footer */
+.footer {
+  border-top-color: rgba(226, 195, 207, .7);
+}
+
+/* Keep the Christmas styling subtle on smaller screens */
+@media (max-width: 760px) {
+  body::before {
+    top: 19%;
+    right: -25px;
+    font-size: 76px;
+  }
+  body::after {
+    bottom: 5%;
+    left: -18px;
+    font-size: 62px;
+  }
+  .topbar {
+    background: rgba(255, 250, 252, .82);
+  }
+}
+
+/* ==============================================
+   SONGMAIL — VISIBLE PINK CHRISTMAS ROMANCE THEME
+   Site-wide only. Existing envelope artwork and
+   opening animations are intentionally untouched.
+============================================== */
+:root {
+  --ink: #563746;
+  --muted: #967783;
+  --pink: #ee9fbd;
+  --pink-dark: #b94f7b;
+  --line: #f0cbd9;
+  --rose: #fff0f6;
+  --shadow: 0 18px 48px rgba(163, 76, 115, .14);
+}
+html { background: #fff4f8; }
+body {
+  background:
+    radial-gradient(ellipse at 12% 8%, rgba(255,190,215,.58), transparent 31%),
+    radial-gradient(ellipse at 88% 22%, rgba(220,240,226,.58), transparent 28%),
+    radial-gradient(ellipse at 55% 92%, rgba(255,220,233,.72), transparent 38%),
+    linear-gradient(145deg,#fff8fb 0%,#ffeaf2 48%,#f6fbf7 100%) !important;
+  color: #563746;
+}
+/* Make the seasonal details visibly appear without covering controls. */
+body::before, body::after {
+  content: "❄  ✧  ❄" !important;
+  position: fixed;
+  display: block;
+  z-index: 0;
+  pointer-events: none;
+  color: rgba(190,104,143,.22);
+  text-shadow: 0 2px 14px rgba(255,255,255,.95);
+  letter-spacing: 18px;
+  line-height: 1.8;
+}
+body::before { top: 105px; right: 12px; font-size: 34px; transform: rotate(12deg); }
+body::after { bottom: 24px; left: 10px; font-size: 27px; transform: rotate(-12deg); }
+.ambient-one { background: #ffcddd !important; opacity: .58; }
+.ambient-two { background: #e4f1e6 !important; opacity: .72; }
+.topbar {
+  background: rgba(255,247,251,.88) !important;
+  border-bottom: 1px solid #efcbd9 !important;
+  box-shadow: 0 5px 24px rgba(167,83,119,.07);
+  backdrop-filter: blur(14px);
+}
+.brand, .brand-mark { color: #a94370 !important; }
+.topbar nav a { color: #89566d !important; }
+.topbar nav a:hover { color: #c04f80 !important; }
+.nav-cta, .btn-primary {
+  color: #fff !important;
+  background: linear-gradient(135deg,#efabc5,#c75d8b) !important;
+  border: 1px solid rgba(180,75,120,.18) !important;
+  box-shadow: 0 9px 23px rgba(190,83,130,.25) !important;
+}
+.btn-light, .about-cta {
+  color: #a44770 !important;
+  background: rgba(255,255,255,.9) !important;
+  border-color: #edc5d5 !important;
+}
+.hero h1 { color: #603b4d !important; }
+.hero h1 em, .eyebrow, .section-head .eyebrow { color: #c15c88 !important; }
+.hero-copy { color: #896f7b !important; }
+.feature, .panel, .letter-card, .music-box, .guestbook-box, #sml-announcement {
+  background: rgba(255,250,252,.94) !important;
+  border-color: #efcfdb !important;
+  box-shadow: 0 15px 40px rgba(157,83,116,.11) !important;
+  backdrop-filter: blur(10px);
+}
+.feature-icon { background: linear-gradient(145deg,#ffe5ef,#eaf5ed) !important; }
+#sml-announcement {
+  background: linear-gradient(110deg,rgba(255,237,245,.98),rgba(239,249,241,.98)) !important;
+  border: 1px solid #edc4d5 !important;
+}
+#sml-announcement .sml-label { color: #b34d79 !important; }
+#sml-announcement h2 { color: #673d52 !important; }
+#sml-announcement .sml-close { color: #ae4b77 !important; border-color: #edc4d5 !important; }
+.field input, .field textarea, .field select, .browse-search input {
+  background: #fff8fb !important;
+  border-color: #edcbd8 !important;
+}
+.field input:focus, .field textarea:focus, .field select:focus, .browse-search input:focus {
+  border-color: #d987a9 !important;
+  box-shadow: 0 0 0 3px rgba(239,190,211,.35) !important;
+}
+.footer { border-top-color: #edcbd8 !important; color: #a17d8d !important; }
+@media (max-width:760px) {
+  .topbar { background: rgba(255,247,251,.96) !important; }
+  body::before { top: 86px; right: -8px; font-size: 23px; }
+  body::after { bottom: 12px; left: -8px; font-size: 20px; }
+}
